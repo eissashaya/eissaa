@@ -1215,9 +1215,41 @@
             background: linear-gradient(135deg, var(--dark) 0%, var(--dark-light) 100%);
         }
 
+        /* ✅ تحسينات التصميم الشامل: شريط التمرير والتحديد والتركيز */
+        ::selection {
+            background: var(--primary);
+            color: #ffffff;
+        }
+
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--light-gray);
+        }
+
+        body.night-mode ::-webkit-scrollbar-track {
+            background: var(--darker);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, var(--primary) 0%, var(--primary-dark) 100%);
+            border-radius: 9999px;
+            border: 2px solid transparent;
+        }
+
+        a:focus-visible,
+        button:focus-visible,
+        input:focus-visible,
+        textarea:focus-visible {
+            outline: 2px solid var(--primary);
+            outline-offset: 3px;
+        }
+
         .works-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
             gap: 2rem;
             margin-top: 2.5rem;
         }
@@ -1232,18 +1264,31 @@
             display: flex;
             flex-direction: column;
             position: relative;
-            border: 1px solid var(--gray-light);
+            border: 1px solid rgba(14, 165, 164, 0.12);
         }
 
         body.night-mode .work-card {
-            background: var(--dark-light);
-            border-color: var(--gray);
+            background: var(--dark-light) !important;
+            border-color: rgba(255, 255, 255, 0.1) !important;
+        }
+
+        body.night-mode .work-content {
+            background: var(--dark-light) !important;
+        }
+
+        body.night-mode .work-content h3 {
+            color: #f8fafc !important;
+        }
+
+        body.night-mode .work-content p,
+        body.night-mode .work-features li {
+            color: #cbd5e1 !important;
         }
 
         .work-card:hover {
-            transform: translateY(-10px);
-            box-shadow: var(--shadow-lg);
-            border-color: var(--primary);
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px -12px rgba(14, 165, 164, 0.2), var(--shadow-lg);
+            border-color: var(--primary) !important;
         }
 
         .work-image {
@@ -1413,7 +1458,7 @@
 
         .apps-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
             gap: 1.75rem;
             margin: 2.5rem 0;
         }
@@ -3485,6 +3530,38 @@
                         </div>
                     </div>
                 </div>
+
+                <!-- عمل 9: BMW Car Gallery -->
+                <div class="work-card fade-in" data-work="bmw">
+                    <div class="work-image">
+                        <img src="imgs/BMW Car Gallery/care1.png" alt="BMW Car Gallery - معرض سيارات BMW" loading="lazy" width="400" height="250" onclick="openLightbox(this.src)">
+                        <div class="work-badge">معرض سيارات فاخر</div>
+                        <div class="work-overlay">
+                            <h3>BMW Car Gallery</h3>
+                            <p>اكتشف عالم BMW واستعرض أحدث السيارات والموديلات</p>
+                        </div>
+                    </div>
+
+                    <div class="work-content">
+                        <h3>BMW Car Gallery</h3>
+                        <p>اكتشف عالم BMW واستعرض أحدث السيارات والموديلات. استكشف مجموعة مختارة من سيارات BMW، وتعرف على الموديلات والأسعار والمواصفات.</p>
+
+                        <div class="work-features">
+                            <ul>
+                                <li><i class="fas fa-check"></i> استعراض أحدث موديلات BMW</li>
+                                <li><i class="fas fa-check"></i> عرض الأسعار والمواصفات التفصيلية</li>
+                                <li><i class="fas fa-check"></i> معرض صور عالي الجودة للسيارات</li>
+                                <li><i class="fas fa-check"></i> واجهة عصرية متجاوبة وسهلة التصفح</li>
+                            </ul>
+                        </div>
+
+                        <div class="work-buttons">
+                            <button class="work-btn primary view-details" data-work="bmw">
+                                <i class="fas fa-eye"></i> عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -4464,8 +4541,8 @@
                                     <img src="imgs/Juice ERP System – نظام إدارة شركات العصائر/لقطة شاشة 2026-07-06 190022.png" alt="Products">
                                     <div class="screenshot-label">إدارة المنتجات</div>
                                 </div>
-                                <div class="screenshot-item" onclick="openLightbox('imgs/Juice ERP System – نظام إدارة شركات العصائر/لقطة شاشة 2026-07-06 190022.png')">
-                                    <img src="imgs/Juice ERP System – نظام إدارة شركات العصائر/لقطة شاشة 2026-07-06 190022.png" alt="Sales">
+                                <div class="screenshot-item" onclick="openLightbox('imgs/Juice ERP System – نظام إدارة شركات العصائر/لقطة شاشة 2026-07-06 190533.png')">
+                                    <img src="imgs/Juice ERP System – نظام إدارة شركات العصائر/لقطة شاشة 2026-07-06 190533.png" alt="Sales">
                                     <div class="screenshot-label">نظام المبيعات</div>
                                 </div>
                                 <div class="screenshot-item" onclick="openLightbox('imgs/Juice ERP System – نظام إدارة شركات العصائر/لقطة شاشة 2026-07-06 190104.png')">
@@ -4521,6 +4598,87 @@
                     </p>
                     <div class="modal-buttons">
                         <a href="https://wa.me/967776295164" target="_blank" class="modal-btn primary">
+                            <i class="fab fa-whatsapp"></i> تواصل عبر واتساب
+                        </a>
+                        <a href="#contact" class="modal-btn secondary">
+                            <i class="fas fa-envelope"></i> أرسل رسالة
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: BMW Car Gallery -->
+    <div class="modal-overlay" id="modalBMW" role="dialog" aria-labelledby="modalBMWTitle" aria-hidden="true" style="display:none;">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModalBMW" aria-label="إغلاق">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="work-modal">
+                <div class="modal-header">
+                    <div class="modal-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h2 id="modalBMWTitle">
+                        BMW Car Gallery
+                    </h2>
+                    <p>
+                        اكتشف عالم BMW واستعرض أحدث السيارات والموديلات.
+                        استكشف مجموعة مختارة من سيارات BMW، وتعرف على الموديلات والأسعار والمواصفات بتجربة بصرية فاخرة.
+                    </p>
+                </div>
+                <div class="modal-body">
+                    <div class="modal-grid">
+                        <div class="screenshots-section">
+                            <h3><i class="fas fa-images"></i> معرض الصور</h3>
+                            <div class="screenshots-grid" style="grid-template-columns:repeat(2,1fr);gap:1rem;">
+                                <div class="screenshot-item" onclick="openLightbox('imgs/BMW Car Gallery/care1.png')">
+                                    <img src="imgs/BMW Car Gallery/care1.png" alt="BMW Car Gallery - الواجهة الرئيسية">
+                                    <div class="screenshot-label">الواجهة الرئيسية</div>
+                                </div>
+                                <div class="screenshot-item" onclick="openLightbox('imgs/BMW Car Gallery/care2.png')">
+                                    <img src="imgs/BMW Car Gallery/care2.png" alt="BMW Car Gallery - استعراض الموديلات">
+                                    <div class="screenshot-label">استعراض الموديلات</div>
+                                </div>
+                                <div class="screenshot-item" onclick="openLightbox('imgs/BMW Car Gallery/care3.png')">
+                                    <img src="imgs/BMW Car Gallery/care3.png" alt="BMW Car Gallery - تفاصيل السيارة">
+                                    <div class="screenshot-label">تفاصيل السيارة</div>
+                                </div>
+                                <div class="screenshot-item" onclick="openLightbox('imgs/BMW Car Gallery/care4.png')">
+                                    <img src="imgs/BMW Car Gallery/care4.png" alt="BMW Car Gallery - الأسعار والمواصفات">
+                                    <div class="screenshot-label">الأسعار والمواصفات</div>
+                                </div>
+                                <div class="screenshot-item" onclick="openLightbox('imgs/BMW Car Gallery/care5.png')">
+                                    <img src="imgs/BMW Car Gallery/care5.png" alt="BMW Car Gallery - المعرض التفاعلي">
+                                    <div class="screenshot-label">المعرض التفاعلي</div>
+                                </div>
+                                <div class="screenshot-item" onclick="openLightbox('imgs/BMW Car Gallery/care6.png')">
+                                    <img src="imgs/BMW Car Gallery/care6.png" alt="BMW Car Gallery - تصميم متجاوب">
+                                    <div class="screenshot-label">تصميم متجاوب</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <h3>وصف المشروع</h3>
+                            <p>
+                                منصة ويب حديثة مخصصة لعشاق سيارات BMW، تتيح استكشاف مجموعة مختارة من أحدث الموديلات
+                                مع عرض احترافي للأسعار والمواصفات الفنية والصور عالية الدقة.
+                            </p>
+                            <ul>
+                                <li>عرض أحدث سيارات وموديلات BMW بتصنيفات واضحة ومنظمة.</li>
+                                <li>صفحات تفاصيل لكل سيارة تتضمن المواصفات الفنية والأسعار.</li>
+                                <li>معرض صور تفاعلي عالي الدقة مع إمكانية التكبير.</li>
+                                <li>تصميم فاخر يعكس هوية BMW ويدعم جميع أحجام الشاشات.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <h3>هل ترغب في تصميم موقع معرض سيارات أو متجر إلكتروني احترافي؟</h3>
+                    <p>تواصل معي الآن لتحويل فكرتك إلى موقع عصري سريع ومتجاوب.</p>
+                    <div class="modal-buttons">
+                        <a href="https://wa.me/967776295164" target="_blank" rel="noopener noreferrer" class="modal-btn primary">
                             <i class="fab fa-whatsapp"></i> تواصل عبر واتساب
                         </a>
                         <a href="#contact" class="modal-btn secondary">
@@ -4808,6 +4966,7 @@
                     else if (workId === 'attendance') modalId = 'modalAttendance';
                     else if (workId === 'logistics') modalId = 'modalLogistics';
                     else if (workId === 'juice') modalId = 'modalJuiceERP';
+                    else if (workId === 'bmw') modalId = 'modalBMW';
 
                     const modal = document.getElementById(modalId);
 
