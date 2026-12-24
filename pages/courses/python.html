@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>كورس بايثون للمبتدئين | تعلم البرمجة مع عيسى شايع</title>
+  <meta name="description" content="دورة بايثون للمبتدئين بالعربية: تعلم أساسيات لغة بايثون والمتغيرات وأنواع البيانات وحل المشكلات البرمجية مع تطبيقات عملية ومشروع رسم علم اليمن.">
+  <link rel="canonical" href="https://eissashaya.github.io/eissaa/pages/courses/python.html">
+  <meta name="theme-color" content="#2563eb">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="عيسى شايع">
+  <meta property="og:title" content="كورس بايثون للمبتدئين | تعلم البرمجة مع عيسى شايع">
+  <meta property="og:description" content="دورة بايثون للمبتدئين بالعربية: تعلم أساسيات لغة بايثون والمتغيرات وأنواع البيانات وحل المشكلات البرمجية مع تطبيقات عملية ومشروع رسم علم اليمن.">
+  <meta property="og:url" content="https://eissashaya.github.io/eissaa/pages/courses/python.html">
+  <meta property="og:image" content="https://eissashaya.github.io/eissaa/assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../../assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/global.css">
+  <link rel="stylesheet" href="../../assets/css/page.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    "name": "أساسيات بايثون للمبتدئين",
+    "description": "دورة بايثون للمبتدئين بالعربية: تعلم أساسيات لغة بايثون والمتغيرات وأنواع البيانات وحل المشكلات البرمجية مع تطبيقات عملية ومشروع رسم علم اليمن.",
+    "url": "https://eissashaya.github.io/eissaa/pages/courses/python.html",
+    "inLanguage": "ar",
+    "educationalLevel": "مبتدئ",
+    "isAccessibleForFree": true,
+    "provider": {
+      "@type": "Person",
+      "name": "عيسى شايع",
+      "url": "https://eissashaya.github.io/eissaa/"
+    },
+    "about": [
+      { "@type": "Thing", "name": "Python" },
+      { "@type": "Thing", "name": "أساسيات البرمجة" }
+    ]
+  }
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GEB43FT1P2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GEB43FT1P2');
+  </script>
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar-site">
+    <div class="container-site navbar-inner">
+      <a href="../../index.html" class="brand" aria-label="عيسى شايع - الرئيسية">
+        <span class="brand-logo">ES</span>
+        <span class="brand-text">
+          <span class="brand-name">عيسى شايع</span>
+          <span class="brand-role">Flutter & Web Developer</span>
+        </span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="../../index.html">الرئيسية</a></li>
+        <li><a href="../about.html">من أنا</a></li>
+        <li><a href="../works.html">أعمالي</a></li>
+        <li><a href="../apps.html">تطبيقاتي</a></li>
+        <li><a href="../courses.html" class="active">الدورات</a></li>
+        <li><a href="../contact.html">تواصل</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="../contact.html" class="btn-site btn-primary btn-sm">اطلب مشروعك</a>
+        <button class="nav-toggle" aria-label="القائمة"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </nav>
+  <div class="nav-mobile">
+    <a href="../../index.html">الرئيسية</a>
+    <a href="../about.html">من أنا</a>
+    <a href="../works.html">أعمالي</a>
+    <a href="../apps.html">تطبيقاتي</a>
+    <a href="../courses.html" class="active">الدورات</a>
+    <a href="../contact.html">تواصل</a>
+  </div>
+
+  <!-- ================= COURSE HERO ================= -->
+  <section class="course-hero">
+    <div class="container-site course-hero-inner">
+      <img src="../../assets/img/courses/python.webp" alt="أساسيات بايثون للمبتدئين" class="course-hero-icon">
+      <div>
+        <span class="chip chip-teal"><i class="fa-solid fa-graduation-cap"></i> دورة تعليمية</span>
+        <h1>أساسيات بايثون للمبتدئين</h1>
+        <p style="color:var(--ink-3);max-width:640px">ابدأ رحلة البرمجة مع لغة بايثون — اللغة الأكثر طلباً في سوق العمل — وتعلّم الأساسيات وكتابة الأكواد وحل المشكلات البرمجية من خلال أمثلة عملية وتطبيقات حقيقية.</p>
+        <div class="course-hero-meta"><span class="chip">مستوى: مبتدئ</span> <span class="chip chip-teal">تطبيقات عملية</span> <span class="chip chip-amber">مشروع ختامي: رسم علم اليمن</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= COURSE CONTENT ================= -->
+  <section class="section">
+    <div class="container-site course-layout">
+      <aside>
+        <div class="toc-card">
+          <h4><i class="fa-solid fa-list-ul"></i> فهرس الدورة</h4>
+          <ol>
+            <li><a href="#what-is-python">ما هي لغة بايثون؟</a></li>
+            <li><a href="#python-features">مميزات بايثون للمطورين</a></li>
+            <li><a href="#vs-other-languages">مميزات بايثون عن باقي اللغات</a></li>
+            <li><a href="#python-uses">استخدامات لغة بايثون</a></li>
+            <li><a href="#data-types">أنواع المتغيرات في بايثون</a></li>
+            <li><a href="#type-conversion">تحديد نوع المتغير</a></li>
+            <li><a href="#yemen-flag">مشروع عملي: رسم علم اليمن</a></li>
+          </ol>
+        </div>
+        <div class="callout callout-teal" style="margin-top:18px">
+          <i class="fa-brands fa-telegram"></i>
+          <p>تابع <a href="https://t.me/EissaCodes" target="_blank" rel="noopener"><b>قناة EissaCodes</b></a> لدروس وامتحانات إضافية.</p>
+        </div>
+      </aside>
+      <div>
+        <div class="content-block" id="what-is-python">
+          <h2>ما هي لغة بايثون؟</h2>
+          <p><b>بايثون (Python)</b> هي لغة برمجة عالية المستوى تم ابتكارها بواسطة <b>Guido van Rossum</b> أثناء عمله في مركز أبحاث <b>Centrum Wiskunde &amp; Informatica</b> عام 1986.</p>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="tl-year">1986</span>
+              <b>بداية الابتكار</b>
+              <p>ابتكر Guido van Rossum لغة بايثون أثناء عمله في مركز أبحاث Centrum Wiskunde &amp; Informatica.</p>
+            </div>
+            <div class="timeline-item">
+              <span class="tl-year">1991</span>
+              <b>أول إصدار عام</b>
+              <p>تم نشر أول إصدار من اللغة لتصبح في متناول الجميع، ومنذ ذلك الحين استمر تطويرها وإضافة الكثير من المزايا عليها في كل إصدار جديد حتى أصبحت إحدى أهم لغات العصر الحديث.</p>
+            </div>
+          </div>
+          <p>تعمل بايثون على جميع أنظمة التشغيل الرئيسية مثل <b>Windows</b> و<b>macOS</b> و<b>Linux</b> و<b>Unix</b>، وتعتبر من أشهر لغات البرمجة على الإطلاق.</p>
+        </div>
+
+        <div class="content-block" id="python-features">
+          <h2>مميزات بايثون للمطورين</h2>
+          <p>تمنح بايثون المبتدئين والمحترفين نقطة انطلاق قوية في عالم البرمجة، وهذه أبرز مميزاتها:</p>
+          <div class="feature-grid">
+            <div class="feature-item"><i class="fa-solid fa-users"></i><b>شعبية كبيرة</b><p>مجتمع كبير مع الكثير من المراجع والدروس للمبتدئين والمحترفين.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-graduation-cap"></i><b>سهلة التعلم</b><p>بناء جملة بسيط وسهل القراءة مقارنة باللغات الأخرى.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-globe"></i><b>متعددة المنصات</b><p>تعمل على جميع أنظمة التشغيل دون الحاجة لتعديلات كبيرة.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-briefcase"></i><b>سوق العمل</b><p>من أكثر اللغات طلباً في سوق العمل التقني حالياً.</p></div>
+          </div>
+        </div>
+
+        <div class="content-block" id="vs-other-languages">
+          <h2>مميزات بايثون عن باقي اللغات</h2>
+          <p>تتميز بايثون بعدة مزايا تجعلها الخيار الأمثل للعديد من المطورين:</p>
+          <div class="table-wrap">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>الميزة</th>
+                  <th>ماذا تعني لك؟</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><b>مجانية بالكامل</b></td>
+                  <td>لا تدفع أي مبلغ للعمل على بايثون.</td>
+                </tr>
+                <tr>
+                  <td><b>سهولة القراءة</b></td>
+                  <td>بناء جملة واضح يمكن قراءته مثل اللغة الإنجليزية.</td>
+                </tr>
+                <tr>
+                  <td><b>التوافق</b></td>
+                  <td>تتعامل بسهولة مع لغات برمجة أخرى مثل C++ وJava.</td>
+                </tr>
+                <tr>
+                  <td><b>المكتبات</b></td>
+                  <td>آلاف المكتبات المجانية لمختلف التطبيقات.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="content-block" id="python-uses">
+          <h2>استخدامات لغة بايثون</h2>
+          <p>تستخدم بايثون في العديد من المجالات الحديثة، ومن أبرزها:</p>
+          <h3>مجالات تطبيق بايثون</h3>
+          <div class="code-block"><pre style="margin:0"><span class="cm"># 1. تطوير الويب (Web Development)</span>
+Django, Flask <span class="cm"># أطر عمل قوية لبناء مواقع ويب</span>
+
+<span class="cm"># 2. علم البيانات (Data Science)</span>
+Pandas, NumPy <span class="cm"># معالجة وتحليل البيانات</span>
+
+<span class="cm"># 3. الذكاء الاصطناعي (AI &amp; ML)</span>
+TensorFlow, PyTorch <span class="cm"># تعلم الآلة والذكاء الاصطناعي</span>
+
+<span class="cm"># 4. الأتمتة (Automation)</span>
+Selenium <span class="cm"># أتمتة المهام المتكررة</span>
+
+<span class="cm"># 5. تطوير الألعاب (Game Development)</span>
+Pygame <span class="cm"># بناء ألعاب ثنائية الأبعاد</span></pre></div>
+        </div>
+
+        <div class="content-block" id="data-types">
+          <h2>أنواع المتغيرات في بايثون</h2>
+          <p>تتعرف بايثون على عدة أنواع من البيانات:</p>
+          <h3>أنواع البيانات الأساسية</h3>
+          <div class="code-block"><pre style="margin:0"><span class="cm"># 1. الأعداد الصحيحة (Integer)</span>
+age = 25
+print(<span class="st">f"age = {type(age)}"</span>)
+
+<span class="cm"># 2. الأعداد العشرية (Float)</span>
+price = 19.99
+print(<span class="st">f"price = {type(price)}"</span>)
+
+<span class="cm"># 3. النصوص (String)</span>
+name = <span class="st">"عيسى شايع"</span>
+print(<span class="st">f"name = {type(name)}"</span>)
+
+<span class="cm"># 4. القيم المنطقية (Boolean)</span>
+is_active = <span class="kw">True</span>
+print(<span class="st">f"is_active = {type(is_active)}"</span>)
+
+<span class="cm"># 5. القوائم (List)</span>
+fruits = [<span class="st">"تفاح"</span>, <span class="st">"موز"</span>, <span class="st">"برتقال"</span>]
+print(<span class="st">f"fruits = {type(fruits)}"</span>)</pre></div>
+          <h3>النتيجة عند التشغيل</h3>
+          <div class="code-block"><pre style="margin:0">age = &lt;class 'int'&gt;
+price = &lt;class 'float'&gt;
+name = &lt;class 'str'&gt;
+is_active = &lt;class 'bool'&gt;
+fruits = &lt;class 'list'&gt;</pre></div>
+          <h3>ملخص أنواع البيانات</h3>
+          <div class="table-wrap">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>النوع</th>
+                  <th>مثال من الكود</th>
+                  <th>الوصف</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><b>Integer</b></td>
+                  <td><code>age = 25</code></td>
+                  <td>الأعداد الصحيحة</td>
+                </tr>
+                <tr>
+                  <td><b>Float</b></td>
+                  <td><code>price = 19.99</code></td>
+                  <td>الأعداد العشرية</td>
+                </tr>
+                <tr>
+                  <td><b>String</b></td>
+                  <td><code>name = "عيسى شايع"</code></td>
+                  <td>النصوص</td>
+                </tr>
+                <tr>
+                  <td><b>Boolean</b></td>
+                  <td><code>is_active = True</code></td>
+                  <td>القيم المنطقية (True / False)</td>
+                </tr>
+                <tr>
+                  <td><b>List</b></td>
+                  <td><code>fruits = ["تفاح", "موز", "برتقال"]</code></td>
+                  <td>القوائم التي تحتوي على عدة عناصر</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="content-block" id="type-conversion">
+          <h2>تحديد نوع المتغير</h2>
+          <p>يمكنك تحديد نوع المتغير باستخدام دوال التحويل:</p>
+          <h3>تحويل أنواع البيانات</h3>
+          <div class="code-block"><pre style="margin:0"><span class="cm"># تحويل الأنواع المختلفة</span>
+x = str(50)      <span class="cm"># تحويل إلى نص</span>
+y = int(50)      <span class="cm"># تحويل إلى عدد صحيح</span>
+z = float(50)    <span class="cm"># تحويل إلى عدد عشري</span>
+s = bool(0)      <span class="cm"># تحويل إلى قيمة منطقية (True/False)</span>
+
+<span class="cm"># عرض النتائج</span>
+print(<span class="st">'x ='</span>, x)
+print(<span class="st">'y ='</span>, y)
+print(<span class="st">'z ='</span>, z)
+print(<span class="st">'s ='</span>, s)
+
+<span class="cm"># عرض الأنواع</span>
+print(<span class="st">'نوع x هو:'</span>, type(x))
+print(<span class="st">'نوع y هو:'</span>, type(y))</pre></div>
+          <h3>النتيجة عند التشغيل</h3>
+          <div class="code-block"><pre style="margin:0;direction:rtl;text-align:right">x = '50'
+y = 50
+z = 50.0
+s = False
+نوع x هو: &lt;class 'str'&gt;
+نوع y هو: &lt;class 'int'&gt;</pre></div>
+          <div class="callout">
+            <i class="fa-solid fa-lightbulb"></i>
+            <p>لاحظ أن القيمة المنطقية للصفر تساوي <b>False</b>، بينما أي قيمة غير الصفر تُعتبر <b>True</b> عند التحويل بـ bool().</p>
+          </div>
+        </div>
+
+        <div class="content-block" id="yemen-flag">
+          <h2>مشروع عملي: رسم علم اليمن</h2>
+          <p>في هذا المشروع الختامي سنستخدم مكتبة <b>Turtle</b> في بايثون لرسم علم الجمهورية اليمنية، وهو يتكون من ثلاثة ألوان: الأحمر في الأعلى، الأبيض في الوسط، والأسود في الأسفل.</p>
+          <div aria-label="علم الجمهورية اليمنية" style="max-width:340px;margin:6px 0 20px;border-radius:12px;overflow:hidden;border:1px solid var(--border-soft);box-shadow:var(--shadow-sm)">
+            <div style="height:54px;background:#CE1126"></div>
+            <div style="height:54px;background:#fff"></div>
+            <div style="height:54px;background:#000"></div>
+          </div>
+          <p style="color:var(--ink-3);font-size:14px;margin-top:-10px">علم الجمهورية اليمنية</p>
+          <h3>رسم علم اليمن باستخدام بايثون</h3>
+          <div class="code-block"><pre style="margin:0"><span class="kw">import</span> turtle
+
+<span class="cm"># إعداد نافذة الرسم</span>
+screen = turtle.Screen()
+screen.setup(width=600, height=400)
+screen.title(<span class="st">"علم اليمن - Python Turtle"</span>)
+
+<span class="cm"># إنشاء قلم الرسم</span>
+pen = turtle.Turtle()
+pen.speed(0)  <span class="cm"># أقصى سرعة</span>
+pen.hideturtle()
+
+<span class="cm"># رسم الشريط الأحمر</span>
+pen.penup()
+pen.goto(-300, 133)
+pen.pendown()
+pen.color(<span class="st">"#CE1126"</span>)  <span class="cm"># اللون الأحمر</span>
+pen.begin_fill()
+<span class="kw">for</span> _ <span class="kw">in</span> range(2):
+    pen.forward(600)
+    pen.right(90)
+    pen.forward(133)
+    pen.right(90)
+pen.end_fill()
+
+<span class="cm"># رسم الشريط الأبيض</span>
+pen.penup()
+pen.goto(-300, 0)
+pen.pendown()
+pen.color(<span class="st">"white"</span>)
+pen.begin_fill()
+<span class="kw">for</span> _ <span class="kw">in</span> range(2):
+    pen.forward(600)
+    pen.right(90)
+    pen.forward(133)
+    pen.right(90)
+pen.end_fill()
+
+<span class="cm"># رسم الشريط الأسود</span>
+pen.penup()
+pen.goto(-300, -133)
+pen.pendown()
+pen.color(<span class="st">"black"</span>)
+pen.begin_fill()
+<span class="kw">for</span> _ <span class="kw">in</span> range(2):
+    pen.forward(600)
+    pen.right(90)
+    pen.forward(133)
+    pen.right(90)
+pen.end_fill()
+
+<span class="cm"># إضافة النص</span>
+pen.penup()
+pen.goto(0, -180)
+pen.color(<span class="st">"#333"</span>)
+pen.write(<span class="st">"علم الجمهورية اليمنية"</span>, align=<span class="st">"center"</span>,
+          font=(<span class="st">"Arial"</span>, 16, <span class="st">"bold"</span>))
+
+<span class="cm"># إبقاء النافذة مفتوحة</span>
+turtle.done()</pre></div>
+          <div class="callout">
+            <i class="fa-solid fa-terminal"></i>
+            <p>قم بتشغيل هذا الكود في بيئة بايثون لتشاهد العلم مرسوماً أمامك!</p>
+          </div>
+          <div class="callout callout-teal">
+            <i class="fa-solid fa-lightbulb"></i>
+            <p>تلميح: يمكنك تعديل الألوان والأبعاد لرسم أعلام دول أخرى!</p>
+          </div>
+        </div>
+
+        <nav class="course-nav">
+          <a href="../courses.html" class="btn-site btn-ghost"><i class="fa-solid fa-arrow-right"></i> كل الدورات</a>
+          <a href="cpp.html" class="btn-site btn-primary">التالي: أساسيات C++ المتقدمة <i class="fa-solid fa-arrow-left"></i></a>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer-site">
+    <div class="container-site">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="brand-logo">ES</span>
+            <span class="brand-name">عيسى شايع</span>
+          </div>
+          <p class="footer-desc">
+            مبرمج ومطور ويب وتطبيقات موبايل بخبرة واسعة. أقدم خدمات برمجية احترافية
+            ودورات تعليمية في مختلف مجالات البرمجة، مع تركيز على حلول مبتكرة وعملية.
+          </p>
+          <div class="footer-social">
+            <a href="https://github.com/eissashaya" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://t.me/EissaCodes" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+            <a href="https://wa.me/967776295164" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://facebook.com/profile.php?id=100031199948943" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://instagram.com/v_b.j" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../../index.html"><i class="fa-solid fa-angle-left"></i> الرئيسية</a></li>
+            <li><a href="../about.html"><i class="fa-solid fa-angle-left"></i> من أنا</a></li>
+            <li><a href="../works.html"><i class="fa-solid fa-angle-left"></i> أعمالي</a></li>
+            <li><a href="../apps.html"><i class="fa-solid fa-angle-left"></i> تطبيقاتي</a></li>
+            <li><a href="../courses.html"><i class="fa-solid fa-angle-left"></i> الدورات</a></li>
+            <li><a href="../contact.html"><i class="fa-solid fa-angle-left"></i> تواصل معي</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">معلومات الاتصال</h4>
+          <ul class="footer-contact">
+            <li><i class="fa-solid fa-phone"></i><a href="tel:+967776295164" dir="ltr">+967 776 295 164</a></li>
+            <li><i class="fa-solid fa-envelope"></i><a href="mailto:eissashaya@gmail.com">eissashaya@gmail.com</a></li>
+            <li><i class="fa-solid fa-location-dot"></i>اليمن — إب</li>
+          </ul>
+          <form id="newsletterForm" class="mt-3" style="background:rgba(255,255,255,.05);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,.08)">
+            <label style="color:#e2e8f0;font-family:var(--font-head);font-weight:700;font-size:14px;display:block;margin-bottom:8px">اشترك في النشرة البريدية</label>
+            <div style="display:flex;gap:8px">
+              <input type="email" required placeholder="بريدك الإلكتروني" dir="ltr" style="flex:1;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:#fff;padding:10px 14px;border-radius:9px;font-size:14px;outline:none">
+              <button class="btn-site btn-primary btn-sm" type="submit" style="flex-shrink:0">اشترك</button>
+            </div>
+            <p class="form-note" style="color:#94a3b8;font-size:12.5px;margin-top:8px;margin-bottom:0">كن أول من يعلم بالدورات الجديدة والعروض.</p>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-bottom-inner">
+          <p class="footer-copy">جميع الحقوق محفوظة © <span class="current-year">2026</span> — المبرمج عيسى شايع</p>
+          <p class="footer-copy" dir="ltr">Built with <i class="fa-solid fa-heart" style="color:#ef4444"></i> &amp; Flutter-friendly web tech</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/967776295164" target="_blank" rel="noopener" class="whatsapp-float" aria-label="تواصل عبر واتساب">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+  <button class="back-top" aria-label="العودة للأعلى"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <div class="lightbox-overlay" id="lightboxOverlay">
+    <button class="lightbox-close" aria-label="إغلاق"><i class="fa-solid fa-xmark"></i></button>
+    <img id="lightboxImg" src="" alt="معاينة الصورة">
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../../assets/js/global.js"></script>
+</body>
+</html>
