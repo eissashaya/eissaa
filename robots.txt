@@ -2,7 +2,9 @@ User-agent: *
 Allow: /
 
 # السماح بأرشفة الصور والملفات
-Allow: /assets/
+Allow: /imgs/
+Allow: /*.css$
+Allow: /*.js$
 
 # خريطة الموقع
 Sitemap: https://eissashaya.github.io/eissaa/sitemap.xml
