@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أساسيات لغة C++ المتقدمة | دورة عيسى شايع</title>
+  <meta name="description" content="دورة C++ شاملة بالعربية: تعلم البرمجة الكائنية OOP وإدارة الذاكرة وتطوير البرامج عالية الأداء مع شرح تاريخ اللغة ومقارناتها ومستقبلها.">
+  <link rel="canonical" href="https://eissashaya.github.io/eissaa/pages/courses/cpp.html">
+  <meta name="theme-color" content="#2563eb">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="عيسى شايع">
+  <meta property="og:title" content="أساسيات لغة C++ المتقدمة | دورة عيسى شايع">
+  <meta property="og:description" content="دورة C++ شاملة بالعربية: تعلم البرمجة الكائنية OOP وإدارة الذاكرة وتطوير البرامج عالية الأداء مع شرح تاريخ اللغة ومقارناتها ومستقبلها.">
+  <meta property="og:url" content="https://eissashaya.github.io/eissaa/pages/courses/cpp.html">
+  <meta property="og:image" content="https://eissashaya.github.io/eissaa/assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../../assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/global.css">
+  <link rel="stylesheet" href="../../assets/css/page.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    "name": "أساسيات C++ المتقدمة",
+    "description": "دورة C++ شاملة بالعربية: تعلم البرمجة الكائنية OOP وإدارة الذاكرة وتطوير البرامج عالية الأداء مع شرح تاريخ اللغة ومقارناتها ومستقبلها.",
+    "inLanguage": "ar",
+    "url": "https://eissashaya.github.io/eissaa/pages/courses/cpp.html",
+    "courseCode": "cpp",
+    "provider": {
+      "@type": "Person",
+      "name": "عيسى شايع",
+      "url": "https://eissashaya.github.io/eissaa/"
+    }
+  }
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GEB43FT1P2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GEB43FT1P2');
+  </script>
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar-site">
+    <div class="container-site navbar-inner">
+      <a href="../../index.html" class="brand" aria-label="عيسى شايع - الرئيسية">
+        <span class="brand-logo">ES</span>
+        <span class="brand-text">
+          <span class="brand-name">عيسى شايع</span>
+          <span class="brand-role">Flutter & Web Developer</span>
+        </span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="../../index.html">الرئيسية</a></li>
+        <li><a href="../about.html">من أنا</a></li>
+        <li><a href="../works.html">أعمالي</a></li>
+        <li><a href="../apps.html">تطبيقاتي</a></li>
+        <li><a href="../courses.html" class="active">الدورات</a></li>
+        <li><a href="../contact.html">تواصل</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="../contact.html" class="btn-site btn-primary btn-sm">اطلب مشروعك</a>
+        <button class="nav-toggle" aria-label="القائمة"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </nav>
+  <div class="nav-mobile">
+    <a href="../../index.html">الرئيسية</a>
+    <a href="../about.html">من أنا</a>
+    <a href="../works.html">أعمالي</a>
+    <a href="../apps.html">تطبيقاتي</a>
+    <a href="../courses.html" class="active">الدورات</a>
+    <a href="../contact.html">تواصل</a>
+  </div>
+
+  <!-- ================= COURSE HERO ================= -->
+  <section class="course-hero">
+    <div class="container-site course-hero-inner">
+      <img src="../../assets/img/courses/cpp.webp" alt="أساسيات C++ المتقدمة" class="course-hero-icon">
+      <div>
+        <span class="chip chip-teal"><i class="fa-solid fa-graduation-cap"></i> دورة تعليمية</span>
+        <h1>أساسيات C++ المتقدمة</h1>
+        <p style="color:var(--ink-3);max-width:640px">لغة برمجة قوية ومتعددة الاستخدامات، تجمع بين قوة لغة C وسرعتها ومرونة البرمجة الكائنية (OOP) لبناء برامج عالية الأداء.</p>
+        <div class="course-hero-meta"><span class="chip">مستوى: متوسط</span> <span class="chip chip-teal">40+ سنة من التطور</span> <span class="chip chip-amber">أداء عالٍ</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= COURSE CONTENT ================= -->
+  <section class="section">
+    <div class="container-site course-layout">
+      <aside>
+        <div class="toc-card">
+          <h4><i class="fa-solid fa-list-ul"></i> فهرس الدورة</h4>
+          <ol>
+            <li><a href="#overview">نظرة عامة على لغة C++</a></li>
+            <li><a href="#users">من يستخدم C++؟</a></li>
+            <li><a href="#history">تاريخ وتطور اللغة</a></li>
+            <li><a href="#features">مميزات وعيوب اللغة</a></li>
+            <li><a href="#uses">الاستخدامات والتطبيقات</a></li>
+            <li><a href="#comparison">مقارنة مع اللغات الأخرى</a></li>
+            <li><a href="#future">مستقبل C++</a></li>
+            <li><a href="#lessons">الدرس الأول: أول برنامج</a></li>
+          </ol>
+        </div>
+        <div class="callout callout-teal" style="margin-top:18px">
+          <i class="fa-brands fa-telegram"></i>
+          <p>تابع <a href="https://t.me/EissaCodes" target="_blank" rel="noopener"><b>قناة EissaCodes</b></a> لدروس وامتحانات إضافية.</p>
+        </div>
+      </aside>
+      <div>
+
+        <div class="content-block" id="overview">
+          <h2>نظرة عامة على لغة C++</h2>
+          <p>لغة C++ هي لغة برمجة عالية المستوى ومتعددة النماذج، تم تطويرها كامتداد للغة C الشهيرة. تجمع بين ميزات البرمجة الإجرائية والبرمجة الكائنية (OOP) والبرمجة العامة (Generic Programming).</p>
+          <div class="feature-grid">
+            <div class="feature-item"><i class="fa-solid fa-hourglass-half"></i><b>40+</b><p>سنة من التطور المستمر منذ نشأتها في مختبرات بل.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-ranking-star"></i><b>#4</b><p>ترتيبها بين لغات البرمجة الأكثر استخداماً.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-users"></i><b>ملايين</b><p>المطورين حول العالم يستخدمونها في مختلف المجالات.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-gauge-high"></i><b>سريع</b><p>أداء قريب من لغة التجميع (Assembly).</p></div>
+          </div>
+          <h3>ما هي لغة C++؟</h3>
+          <p>C++ هي لغة مترجمة (Compiled Language) تتميز بأدائها العالي وقربها من لغة الآلة. صُممت لتكون متوافقة مع لغة C، حيث يمكن تشغيل معظم برامج C في بيئة C++ مع تعديلات طفيفة.</p>
+          <h3>لماذا تتعلم C++؟</h3>
+          <ul>
+            <li>فهم أساسيات الذاكرة وإدارة الموارد</li>
+            <li>القدرة على تطوير برامج عالية الأداء</li>
+            <li>المرونة في البرمجة (إجرائية، كائنية، عامة)</li>
+            <li>تطوير مهارات حل المشكلات المعقدة</li>
+            <li>الطلب الكبير على مطوري C++ في سوق العمل</li>
+          </ul>
+        </div>
+
+        <div class="content-block" id="users">
+          <h2>من يستخدم C++؟</h2>
+          <p>تُعد C++ الخيار الأول لفئات متعددة من المطورين حول العالم:</p>
+          <div class="feature-grid">
+            <div class="feature-item"><i class="fa-solid fa-gamepad"></i><b>مطورو الألعاب</b><p>تُستخدم في محركات الألعاب الشهيرة مثل Unreal Engine.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-desktop"></i><b>مطورو الأنظمة</b><p>تُستخدم في أنظمة التشغيل مثل Windows وLinux.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-robot"></i><b>مطورو الذكاء الاصطناعي</b><p>تُستخدم في مكتبات التعلم الآلي مثل TensorFlow.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-bolt"></i><b>مطورو التطبيقات السريعة</b><p>تُستخدم في التطبيقات التي تتطلب أداءً عالياً.</p></div>
+          </div>
+        </div>
+
+        <div class="content-block" id="history">
+          <h2>تاريخ وتطور لغة C++</h2>
+          <p>مرّت لغة C++ بمحطات مهمة منذ فكرتها الأولى عام 1979 وحتى المعايير الحديثة:</p>
+          <div class="timeline">
+            <div class="timeline-item"><span class="tl-year">1979</span><b>بداية الفكرة</b><p>بدأ بيارن ستروستروب العمل على "C مع الأصناف" (C with Classes) في مختبرات بل كامتداد للغة C.</p></div>
+            <div class="timeline-item"><span class="tl-year">1983</span><b>ظهور الاسم C++</b><p>تم تغيير اسم اللغة إلى C++، حيث يشير ++ إلى عامل الزيادة في لغة C، مما يعني "تطوير لغة C".</p></div>
+            <div class="timeline-item"><span class="tl-year">1985</span><b>الإصدار التجاري الأول</b><p>أول إصدار تجاري مع كتاب "The C++ Programming Language" لبيارن ستروستروب.</p></div>
+            <div class="timeline-item"><span class="tl-year">1998</span><b>المعيار الأول C++98</b><p>أول معيار رسمي للغة يصدر من منظمة ISO، مما وحّد ميزات اللغة عبر المترجمات المختلفة.</p></div>
+            <div class="timeline-item"><span class="tl-year">2011</span><b>C++11 — ثورة في اللغة</b><p>إضافة ميزات حديثة مثل الـLambda expressions والـSmart pointers والمزيد.</p></div>
+            <div class="timeline-item"><span class="tl-year">2020</span><b>C++20</b><p>إضافة مفاهيم (Concepts) والنطاقات (Ranges) والمزيد من الميزات الحديثة.</p></div>
+          </div>
+          <h3>مطور اللغة: بيارن ستروستروب</h3>
+          <p>عالم حاسوب دنماركي، وُلد في 30 ديسمبر 1950، حاصل على درجة الدكتوراه في علوم الحاسوب من جامعة كامبريدج. عمل في مختبرات بل وكان هدفه تطوير لغة تجمع بين كفاءة لغة C وقوة البرمجة الكائنية.</p>
+        </div>
+
+        <div class="content-block" id="features">
+          <h2>مميزات وعيوب لغة C++</h2>
+          <h3>مميزات C++</h3>
+          <div class="feature-grid">
+            <div class="feature-item"><i class="fa-solid fa-gauge-high"></i><b>الأداء العالي</b><p>تقدم أداءً قريباً من لغة التجميع مع سهولة البرمجة عالية المستوى.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-cubes"></i><b>البرمجة الكائنية</b><p>دعم كامل للـOOP مع التغليف والوراثة وتعدد الأشكال.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-memory"></i><b>التحكم في الذاكرة</b><p>تسمح بالتحكم المباشر في الذاكرة عبر المؤشرات وإدارة الموارد.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-up-right-and-down-left-from-center"></i><b>المرونة</b><p>تدعم أنماط برمجة متعددة: إجرائية، كائنية، عامة، ووظيفية.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-handshake-angle"></i><b>التوافق مع C</b><p>تتوافق مع معظم كود C مع إضافة ميزات متقدمة.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-industry"></i><b>الاستخدام الواسع</b><p>تُستخدم في مجالات متنوعة من أنظمة التشغيل إلى تطبيقات الويب.</p></div>
+          </div>
+          <h3>عيوب C++</h3>
+          <ul>
+            <li>منحنى تعلم حاد خاصة في مفاهيم الذاكرة والمؤشرات</li>
+            <li>أخطاء الذاكرة مثل تسرب الذاكرة (Memory Leaks) يمكن أن تكون صعبة التتبع</li>
+            <li>بناء الجملة معقد مقارنة بلغات حديثة مثل Python</li>
+            <li>تتطلب كتابة كود أكثر لإنجاز مهام بسيطة</li>
+            <li>غياب المفسّر (Interpreter) مما يعني ضرورة الترجمة قبل التشغيل</li>
+          </ul>
+          <div class="callout">
+            <i class="fa-solid fa-lightbulb"></i>
+            <p>نصيحة: ابدأ بتعلم C++ الحديثة (C++11 فما فوق) واستفد من المؤشرات الذكية (Smart Pointers) لتجنب أخطاء تسرب الذاكرة الشائعة.</p>
+          </div>
+        </div>
+
+        <div class="content-block" id="uses">
+          <h2>استخدامات وتطبيقات لغة C++</h2>
+          <h3>مجالات الاستخدام الرئيسية</h3>
+          <div class="feature-grid">
+            <div class="feature-item"><i class="fa-solid fa-gamepad"></i><b>تطوير الألعاب</b><p>تُستخدم في محركات ألعاب شهيرة مثل Unreal Engine وCryEngine، ومعظم ألعاب AAA مكتوبة بلغة C++.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-desktop"></i><b>أنظمة التشغيل</b><p>أجزاء كبيرة من Windows وLinux وmacOS مكتوبة بلغة C++.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-database"></i><b>قواعد البيانات</b><p>MySQL وMongoDB وغيرها من أنظمة قواعد البيانات تستخدم C++ لنواة النظام.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-chart-line"></i><b>التطبيقات المالية</b><p>تُستخدم في أنظمة التداول عالية التردد بسبب سرعتها الفائقة.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-robot"></i><b>الذكاء الاصطناعي</b><p>TensorFlow وPyTorch وغيرها من مكتبات التعلم الآلي تستخدم C++ في نواة الأداء.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-satellite"></i><b>الأنظمة المضمنة</b><p>تُستخدم في أنظمة السيارات والطائرات والأجهزة الطبية.</p></div>
+          </div>
+          <h3>شركات تستخدم C++</h3>
+          <ul>
+            <li><b>Google:</b> متصفح Chrome ومحرك V8 مكتوبان بلغة C++.</li>
+            <li><b>Microsoft:</b> نظام Windows ومحرك Edge ومكتبات .NET الأساسية.</li>
+            <li><b>Adobe:</b> جميع منتجات Creative Cloud مثل Photoshop وIllustrator.</li>
+            <li><b>Amazon:</b> أجزاء من بنية AWS وخوادم Amazon.</li>
+            <li><b>Facebook:</b> خوادم الهبوط ونظام التخزين Haystack.</li>
+            <li><b>Apple:</b> iOS وmacOS ومتصفح Safari.</li>
+          </ul>
+        </div>
+
+        <div class="content-block" id="comparison">
+          <h2>مقارنة C++ مع لغات أخرى</h2>
+          <div class="table-wrap">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>المعيار</th>
+                  <th>C++</th>
+                  <th>Python</th>
+                  <th>Java</th>
+                  <th>JavaScript</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><b>نوع اللغة</b></td>
+                  <td>مترجمة، ستاتيكية</td>
+                  <td>مفسرة، ديناميكية</td>
+                  <td>مترجمة إلى bytecode</td>
+                  <td>مفسرة، ديناميكية</td>
+                </tr>
+                <tr>
+                  <td><b>الأداء</b></td>
+                  <td>عالٍ جداً</td>
+                  <td>منخفض</td>
+                  <td>متوسط إلى عالي</td>
+                  <td>منخفض إلى متوسط</td>
+                </tr>
+                <tr>
+                  <td><b>سهولة التعلم</b></td>
+                  <td>صعبة</td>
+                  <td>سهلة</td>
+                  <td>متوسطة</td>
+                  <td>سهلة</td>
+                </tr>
+                <tr>
+                  <td><b>إدارة الذاكرة</b></td>
+                  <td>يدوية (تدعم الذكية)</td>
+                  <td>تلقائية</td>
+                  <td>تلقائية (GC)</td>
+                  <td>تلقائية (GC)</td>
+                </tr>
+                <tr>
+                  <td><b>الاستخدامات</b></td>
+                  <td>أنظمة، ألعاب، تطبيقات أداء عالي</td>
+                  <td>ويب، بيانات، تعلم آلي</td>
+                  <td>Enterprise، تطبيقات سطح المكتب</td>
+                  <td>ويب، تطبيقات متصفح</td>
+                </tr>
+                <tr>
+                  <td><b>المكتبات</b></td>
+                  <td>واسعة لكن معقدة</td>
+                  <td>واسعة وسهلة</td>
+                  <td>واسعة ومنظمة</td>
+                  <td>واسعة (Node.js)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>متى تختار C++؟</h3>
+          <ul>
+            <li>عندما يكون الأداء هو الأولوية القصوى</li>
+            <li>لتطوير أنظمة تشغيل أو برامج قريبة من العتاد</li>
+            <li>لبرمجة الألعاب ثلاثية الأبعاد المعقدة</li>
+            <li>عند الحاجة للتحكم الدقيق في الذاكرة والموارد</li>
+            <li>للمشاريع التي تتطلب استقراراً عالياً وأداءً متوقعاً</li>
+          </ul>
+          <h3>متى تختار لغة أخرى؟</h3>
+          <ul>
+            <li><b>Python:</b> للنمذجة السريعة، تحليل البيانات، الذكاء الاصطناعي</li>
+            <li><b>Java:</b> للتطبيقات المؤسسية الكبيرة، تطبيقات Android</li>
+            <li><b>JavaScript:</b> لتطوير الويب والتطبيقات التفاعلية</li>
+            <li><b>Go/Rust:</b> للأنظمة حيث الأمان والتماثل مهمان</li>
+          </ul>
+        </div>
+
+        <div class="content-block" id="future">
+          <h2>مستقبل لغة C++</h2>
+          <h3>تطورات حديثة في C++</h3>
+          <ul>
+            <li><b>C++20:</b> إضافة مفاهيم (Concepts) التي تجعل البرمجة العامة أكثر أماناً</li>
+            <li><b>النطاقات (Ranges):</b> طريقة جديدة للتعامل مع التسلسلات أكثر تعبيراً</li>
+            <li><b>الوحدات (Modules):</b> نظام وحدات جديد يحل مشاكل ملفات الرأس التقليدية</li>
+            <li><b>التماثل (Coroutines):</b> دعم للبرمجة غير المتزامنة بطريقة أكثر سهولة</li>
+          </ul>
+          <h3>الاتجاهات المستقبلية</h3>
+          <div class="feature-grid">
+            <div class="feature-item"><i class="fa-solid fa-brain"></i><b>الذكاء الاصطناعي</b><p>ستبقى C++ اللغة الأساسية لمكتبات الذكاء الاصطناعي عالية الأداء.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-cloud"></i><b>الحوسبة السحابية</b><p>ستُستخدم في الخوادم عالية الأداء ومعالجة البيانات الكبيرة.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-car"></i><b>المركبات الذاتية</b><p>ستلعب دوراً مهماً في أنظمة القيادة الذاتية والأنظمة المضمنة.</p></div>
+            <div class="feature-item"><i class="fa-solid fa-shield-halved"></i><b>الأمان والحماية</b><p>تطوير أدوات وطرق جديدة لكتابة كود C++ أكثر أماناً.</p></div>
+          </div>
+          <h3>نصائح لتعلم C++ في 2024</h3>
+          <ol>
+            <li>ابدأ بالأساسيات ثم تقدّم إلى المفاهيم المتقدمة</li>
+            <li>تعلم C++ الحديثة (C++11 فما فوق) وليس القديمة</li>
+            <li>مارِس إدارة الذاكرة والمؤشرات بعناية</li>
+            <li>تعلم استخدام المكتبات القياسية STL بشكل جيد</li>
+            <li>شارك في مشاريع مفتوحة المصدر لتحسين مهاراتك</li>
+            <li>تابع تحديثات اللغة والمجتمع بشكل مستمر</li>
+          </ol>
+          <h3>خاتمة</h3>
+          <div class="callout callout-teal">
+            <i class="fa-solid fa-circle-check"></i>
+            <p>على الرغم من ظهور لغات برمجة جديدة، تبقى C++ لغة أساسية في عالم البرمجة. قدرتها على التطور مع الحفاظ على التوافق مع الكود القديم، وأدائها الفائق، ومرونتها تجعلها خياراً ممتازاً للمشاريع التي تتطلب الكفاءة والتحكم الدقيق. مع استمرار تطور المعايير (C++23، C++26)، ستظل C++ لغة حيوية ومطلوبة في المستقبل المنظور.</p>
+          </div>
+        </div>
+
+        <div class="content-block" id="lessons">
+          <h2>دروس أساسيات C++</h2>
+          <p>ابدأ رحلتك في تعلم C++ مع هذه الدروس العملية الأساسية.</p>
+          <h3>الدرس الأول: كتابة أول برنامج</h3>
+          <p>كل برنامج في C++ يحتوي على دالة رئيسية تسمى <code>main</code>، وهي نقطة بداية تنفيذ البرنامج.</p>
+          <div class="code-block"><pre style="margin:0"><span class="kw">#include &lt;iostream&gt;</span>
+<span class="kw">using namespace</span> std;
+
+<span class="kw">int</span> main() {
+    cout &lt;&lt; <span class="st">"مرحباً بك في C++!"</span>;
+    <span class="kw">return</span> 0;
+}</pre></div>
+          <h3>شرح أسطر البرنامج</h3>
+          <ul>
+            <li><code>#include &lt;iostream&gt;</code>: تضمين مكتبة الإدخال والإخراج القياسية.</li>
+            <li><code>using namespace std;</code>: يتيح استخدام عناصر المكتبة القياسية مباشرة.</li>
+            <li><code>int main()</code>: الدالة الرئيسية ونقطة بداية تنفيذ البرنامج.</li>
+            <li><code>cout</code>: طباعة الرسالة على الشاشة.</li>
+            <li><code>return 0;</code>: إنهاء البرنامج وإعلام النظام بنجاح التنفيذ.</li>
+          </ul>
+          <div class="callout">
+            <i class="fa-solid fa-lightbulb"></i>
+            <p>جرّب تعديل النص داخل علامتي التنصيص وترجم البرنامج مرة أخرى لطباعة رسالتك الخاصة.</p>
+          </div>
+        </div>
+
+        <nav class="course-nav">
+          <a href="python.html" class="btn-site btn-ghost"><i class="fa-solid fa-arrow-right"></i> السابق: أساسيات بايثون</a>
+          <a href="flutter.html" class="btn-site btn-primary">التالي: تطوير تطبيقات Flutter <i class="fa-solid fa-arrow-left"></i></a>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer-site">
+    <div class="container-site">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="brand-logo">ES</span>
+            <span class="brand-name">عيسى شايع</span>
+          </div>
+          <p class="footer-desc">
+            مبرمج ومطور ويب وتطبيقات موبايل بخبرة واسعة. أقدم خدمات برمجية احترافية
+            ودورات تعليمية في مختلف مجالات البرمجة، مع تركيز على حلول مبتكرة وعملية.
+          </p>
+          <div class="footer-social">
+            <a href="https://github.com/eissashaya" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://t.me/EissaCodes" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+            <a href="https://wa.me/967776295164" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://facebook.com/profile.php?id=100031199948943" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://instagram.com/v_b.j" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="../../index.html"><i class="fa-solid fa-angle-left"></i> الرئيسية</a></li>
+            <li><a href="../about.html"><i class="fa-solid fa-angle-left"></i> من أنا</a></li>
+            <li><a href="../works.html"><i class="fa-solid fa-angle-left"></i> أعمالي</a></li>
+            <li><a href="../apps.html"><i class="fa-solid fa-angle-left"></i> تطبيقاتي</a></li>
+            <li><a href="../courses.html"><i class="fa-solid fa-angle-left"></i> الدورات</a></li>
+            <li><a href="../contact.html"><i class="fa-solid fa-angle-left"></i> تواصل معي</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">معلومات الاتصال</h4>
+          <ul class="footer-contact">
+            <li><i class="fa-solid fa-phone"></i><a href="tel:+967776295164" dir="ltr">+967 776 295 164</a></li>
+            <li><i class="fa-solid fa-envelope"></i><a href="mailto:eissashaya@gmail.com">eissashaya@gmail.com</a></li>
+            <li><i class="fa-solid fa-location-dot"></i>اليمن — إب</li>
+          </ul>
+          <form id="newsletterForm" class="mt-3" style="background:rgba(255,255,255,.05);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,.08)">
+            <label style="color:#e2e8f0;font-family:var(--font-head);font-weight:700;font-size:14px;display:block;margin-bottom:8px">اشترك في النشرة البريدية</label>
+            <div style="display:flex;gap:8px">
+              <input type="email" required placeholder="بريدك الإلكتروني" dir="ltr" style="flex:1;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:#fff;padding:10px 14px;border-radius:9px;font-size:14px;outline:none">
+              <button class="btn-site btn-primary btn-sm" type="submit" style="flex-shrink:0">اشترك</button>
+            </div>
+            <p class="form-note" style="color:#94a3b8;font-size:12.5px;margin-top:8px;margin-bottom:0">كن أول من يعلم بالدورات الجديدة والعروض.</p>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-bottom-inner">
+          <p class="footer-copy">جميع الحقوق محفوظة © <span class="current-year">2026</span> — المبرمج عيسى شايع</p>
+          <p class="footer-copy" dir="ltr">Built with <i class="fa-solid fa-heart" style="color:#ef4444"></i> &amp; Flutter-friendly web tech</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/967776295164" target="_blank" rel="noopener" class="whatsapp-float" aria-label="تواصل عبر واتساب">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+  <button class="back-top" aria-label="العودة للأعلى"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <div class="lightbox-overlay" id="lightboxOverlay">
+    <button class="lightbox-close" aria-label="إغلاق"><i class="fa-solid fa-xmark"></i></button>
+    <img id="lightboxImg" src="" alt="معاينة الصورة">
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../../assets/js/global.js"></script>
+</body>
+</html>
