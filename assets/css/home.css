@@ -155,5 +155,56 @@
 .cta-actions { display: flex; gap: 13px; flex-wrap: wrap; }
 @media (max-width: 768px) { .cta-band { padding: 40px 26px; } }
 
+/* ---------- Mobile hero refinements ---------- */
+@media (max-width: 768px) {
+  .hero { padding: calc(var(--nav-h) + 34px) 0 58px; }
+  .hero-grid { gap: 42px; }
+  .hero h1 { font-size: 31px; line-height: 1.3; }
+  .hero-sub { font-size: 16px; margin-bottom: 24px; }
+  .hero-badge { font-size: 12.5px; padding: 7px 15px; margin-bottom: 18px; }
+  .hero-quote { padding: 14px 17px; font-size: 15px; }
+  .hero-actions { gap: 11px; margin-top: 26px; }
+
+  .avatar-ring { width: min(248px, 62vw); }
+  .float-card { padding: 10px 13px; font-size: 12.5px; gap: 9px; border-radius: 12px; }
+  .float-card i { width: 30px; height: 30px; font-size: 13px; }
+  .float-card small { font-size: 10.5px; }
+  .fc-3 { bottom: -14px; }
+
+  .skills-chips { gap: 8px; margin: 18px 0 24px; }
+  .skills-chips span { font-size: 12.5px; padding: 6px 13px; }
+
+  .course-icon { width: 72px; height: 72px; border-radius: 20px; font-size: 29px; margin-bottom: 15px; }
+  .course-card h3 { font-size: 18px; }
+  .course-meta { gap: 10px 14px; font-size: 12.5px; }
+
+  .project-thumb img { height: 195px; }
+
+  .apps-grid { gap: 14px; }
+  .app-card { padding: 22px 12px 18px; }
+  .app-icon { width: 74px; height: 74px; border-radius: 20px; margin-bottom: 13px; }
+  .app-card h3 { font-size: 15.5px; }
+  .app-rating { font-size: 12.5px; }
+
+  .cta-band { padding: 36px 22px; flex-direction: column; text-align: center; align-items: center; gap: 24px; }
+  .cta-band p { font-size: 15.5px; }
+  .cta-actions { width: 100%; justify-content: center; }
+}
+
+@media (max-width: 380px) {
+  .hero h1 { font-size: 28px; }
+  .avatar-ring { width: 218px; }
+  .float-card { max-width: 42%; }
+}
+
 /* ---------- Section separator link ---------- */
 .section-more { text-align: center; margin-top: 44px; }
+
+/* ---------- Touch devices: disable hover-only transforms ---------- */
+@media (hover: none) {
+  .project-card:hover .project-thumb img { transform: none; }
+  .card-site:hover { transform: none; box-shadow: var(--shadow-sm); }
+  .app-detail:hover { transform: none; }
+  .float-card { animation: none; }
+  .avatar-ring::before { animation: none; }
+}

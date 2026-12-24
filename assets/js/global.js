@@ -18,21 +18,29 @@
     var toggle = document.querySelector('.nav-toggle');
     var mobileMenu = document.querySelector('.nav-mobile');
     if (toggle && mobileMenu) {
-      toggle.addEventListener('click', function () {
-        mobileMenu.classList.toggle('open');
+      var setMenu = function (open) {
+        mobileMenu.classList.toggle('open', open);
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        document.body.classList.toggle('menu-open', open);
         var icon = toggle.querySelector('i');
-        if (icon) {
-          var open = mobileMenu.classList.contains('open');
-          icon.className = open ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
-        }
+        if (icon) icon.className = open ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+      };
+      toggle.addEventListener('click', function () {
+        setMenu(!mobileMenu.classList.contains('open'));
       });
       mobileMenu.querySelectorAll('a').forEach(function (a) {
-        a.addEventListener('click', function () {
-          mobileMenu.classList.remove('open');
-          var icon = toggle.querySelector('i');
-          if (icon) icon.className = 'fa-solid fa-bars';
-        });
+        a.addEventListener('click', function () { setMenu(false); });
       });
+      /* Close when tapping outside the panel */
+      document.addEventListener('click', function (e) {
+        if (mobileMenu.classList.contains('open') &&
+            !e.target.closest('.nav-mobile') &&
+            !e.target.closest('.navbar-site')) setMenu(false);
+      });
+      /* Close if resized up to desktop */
+      window.addEventListener('resize', function () {
+        if (window.innerWidth > 992 && mobileMenu.classList.contains('open')) setMenu(false);
+      }, { passive: true });
     }
 
     /* ---- Reveal on scroll ---- */
@@ -44,6 +52,10 @@
         });
       }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
       revealEls.forEach(function (el) { io.observe(el); });
+      /* Safety net: never leave content invisible */
+      setTimeout(function () {
+        revealEls.forEach(function (el) { el.classList.add('visible'); });
+      }, 3200);
     } else {
       revealEls.forEach(function (el) { el.classList.add('visible'); });
     }
@@ -72,6 +84,46 @@
         });
       }, { threshold: 0.4 });
       counterEls.forEach(function (el) { cio.observe(el); });
+    }
+
+    /* ---- Course TOC collapsible (mobile) ---- */
+    var tocCard = document.querySelector('.toc-card');
+    if (tocCard) {
+      var tocToggle = tocCard.querySelector('.toc-toggle');
+      if (tocToggle) {
+        var setToc = function (collapsed) {
+          tocCard.classList.toggle('collapsed', collapsed);
+          tocToggle.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+        };
+        /* Collapsed by default on phones/tablets to save vertical space */
+        if (window.matchMedia('(max-width: 992px)').matches) setToc(true);
+        tocToggle.addEventListener('click', function () {
+          setToc(!tocCard.classList.contains('collapsed'));
+        });
+        tocToggle.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tocToggle.click(); }
+        });
+      }
+
+      /* Scroll-spy: highlight the section currently in view */
+      var tocLinks = {};
+      tocCard.querySelectorAll('a').forEach(function (a) {
+        var href = a.getAttribute('href') || '';
+        if (href.charAt(0) === '#') tocLinks[href.slice(1)] = a;
+      });
+      var blocks = document.querySelectorAll('.content-block[id]');
+      if (blocks.length && 'IntersectionObserver' in window) {
+        var spy = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) {
+              Object.keys(tocLinks).forEach(function (id) { tocLinks[id].classList.remove('active'); });
+              var link = tocLinks[en.target.id];
+              if (link) link.classList.add('active');
+            }
+          });
+        }, { rootMargin: '-18% 0px -68% 0px' });
+        blocks.forEach(function (b) { spy.observe(b); });
+      }
     }
 
     /* ---- Current year ---- */
